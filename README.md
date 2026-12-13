@@ -39,3 +39,12 @@
 * **Dipakai/ditolak:** Dipakai sebagai draf awal di README.md, .gitignore, data/gen_data.py, src/serial.py, src/paralel.py, ukur/ukur_skala.py, dan tests/test_benar.py (lengkapi hash commit setelah di-commit).
 * **Bukti:** Diuji dengan `python -m unittest discover tests -v > hasil/test_benar.txt 2>&1` dan hasilnya dicatat di `hasil/test_benar.txt`.
 * **Yang dipelajari:** Pembangkitan data deterministik per gambar dengan seed NIM, deteksi lingkaran berbasis Hough buatan sendiri, paralelisasi proses per gambar, dan format pencatatan jurnal.
+
+# J02
+
+- **Tanggal:** 13 Desember 2026
+- **Tujuan:** Membangkitkan dataset skala PTS (`N = 10`), menjalankan `ukur/ukur_skala.py` hingga menghasilkan `hasil/ukur_skala.csv`, dan mengisi bagian `4. Ringkasan Hasil` pada `README.md`.
+- **Prompt / Aktivitas:** Menjalankan `py data/gen_data.py --n 10 --seed 25110110007 --out data`, menjalankan `py ukur/ukur_skala.py`, memeriksa output `hasil/ukur_skala.csv`, dan menyusun ringkasan performa untuk `README.md`.
+- **Dipakai/ditolak:** Memakai argumen `--n 10` (bukan `-n 10`) pada `gen_data.py` dari direktori root repositori, lalu memakai ringkasan metrik `hasil/ukur_skala.csv` (`N = 10`, `--repeats 3`, `cek = 30857`) untuk `README.md`.
+- **Bukti:** Output terminal `Selesai membuat 10 gambar di 'data' (total telur asli: 430)`, `CSV tersimpan di hasil/ukur_skala.csv`, serta pembaruan bagian `4. Ringkasan Hasil` di `README.md`.
+- **Yang dipelajari:** Dampak *overhead* paralelisasi antar jumlah *worker* (`serial`, `1`, `2`, `4`, `8`), konsistensi nilai `cek`, dan pentingnya menjalankan perintah dari direktori root proyek.
