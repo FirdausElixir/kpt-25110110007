@@ -10,7 +10,7 @@
 # 2. Kasus
 * Nomor: 1
 * Judul: Hitung telur di rak penetasan
-* Data: N gambar grayscale 512 x 512, gambar ke-i dari rng(i), SEED = NIM: latar 30..50 per piksel, 20..60 telur berupa lingkaran tidak saling tumpang (jari-jari 18..24, tepi 2 piksel bernilai 200..240, isi 150..180), lalu derau -10..10 per piksel, dipotong ke 0..255.
+* Data: N gambar grayscale 512 x 512, gambar ke-i dari rng(i), SEED = NIM; latar 70..90 per piksel, 20..60 telur berupa lingkaran tidak saling tumpang (jari-jari 10..24, tepi 2 piksel bernilai 200..240, isi 150..   180), lalu derau -10..10 per piksel, dipotong ke 0..255.
 
 # 3. Cara Menjalankan
 * Generate data kecil (tes): `python data/gen_data.py --n 5 --seed <NIM> --out data_test`

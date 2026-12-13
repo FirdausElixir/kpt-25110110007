@@ -2,8 +2,8 @@
 * **Tanggal:** 12 Desember 2026
 * **Tujuan:** Menyiapkan fondasi repositori kpt-25110110007, melengkapi README.md dan .gitignore, serta menyusun draf awal kode Kasus 1 (hitung telur di rak penetasan).
 * **Prompt:** "Buatkan kerangka awal proyek Kasus 1 (hitung telur di rak penetasan) dengan seed berbasis NIM, pemisahan logika serial dan paralel, skrip ukur skala, serta unit test awal sesuai struktur folder repositori."
-* **Ringkasan jawaban Al:** Memberikan draf awal README.md, .gitignore, JURNAL-AI.md, data/gen_data.py, src/serial.py, src/paralel.py, ukur/ukur_skala.py, dan tests/test_benar.py.
-* **Dipakai/ditolak:** Dipakai sebagai draf awal di README.md, .gitignore, data/gen_data.py, src/serial.py, src/paralel.py, ukur/ukur_skala.py, dan tests/test_benar.py (lengkapi hash commit setelah di-commit).
-* **Bukti:** Diuji dengan `python -m unittest discover tests -v > hasil/test_benar.txt 2>&1` dan hasilnya dicatat di `hasil/test_benar.txt`.
+* **Ringkasan jawaban AI:** Memberikan draf awal README.md, .gitignore, JURNAL-AI.md, data/gen_data.py, src/serial.py, src/paralel.py, ukur/ukur_skala.py, dan tests/test_benar.py.
+* **Dipakai/ditolak:** Dipakai sebagai draf awal di `README.md`, `.gitignore`, `JURNAL-AI.md`, `data/gen_data.py`, `src/serial.py`, `src/paralel.py`, `ukur/ukur_skala.py`, dan `tests/test_benar.py` (commit `cd80d22`). Lingkungan lokal memakai Python 3.14.8 lewat peluncur `py` di Windows setelah menginstal `pillow` (`13.0.0`) dan `numpy` (`2.5.5`) agar modul `PIL` tersedia.
+* **Bukti:** Commit `cd80d22` (`Create test_benar.py`) pada repositori `kpt-25110110007`, serta pengujian lokal dengan `py -m unittest discover tests -v > hasil\test_benar.txt 2>&1` yang menghasilkan status `OK` (`Ran 1 test in 31.615s` / `31.100s` untuk `test_paralel_equals_serial`).
 * **Yang dipelajari:** Pembangkitan data deterministik per gambar dengan seed NIM, deteksi lingkaran berbasis Hough buatan sendiri, paralelisasi proses per gambar, dan format pencatatan jurnal.
-*
+```[span_0](start_span)[span_0](end_span)[span_1](start_span)[span_1](end_span)[span_2](start_span)[span_2](end_span)[span_3](start_span)[span_3](end_span)[span_4](start_span)[span_4](end_span)
