@@ -20,7 +20,15 @@
 * Unit test: `python -m unittest discover tests -v`
 
 # 4. Ringkasan Hasil
-* Akan diisi setelah pengukuran skala PTS dan uji beban PAS selesai.
+
+**Dataset & pengukuran:** 10 gambar grayscale `512 x 512` (`--seed 25110110007`, total 430 telur asli), diukur menggunakan `ukur/ukur_skala.py` (`--repeats 3`, nilai `cek` konsisten `30857` di semua baris).
+**Waktu eksekusi (rata-rata 3 ulangan):**
+  - `serial`: ~58.02 detik (`59.1402s`, `56.5047s`, `58.4077s`)
+  - `worker = 1`: ~57.87 detik (`58.3394s`, `56.6729s`, `58.5914s`)
+  - `worker = 2`: ~70.29 detik (`72.5348s`, `68.2883s`, `70.0625s`)
+  - `worker = 4`: ~48.19 detik (`49.1175s`, `47.3331s`, `48.1306s`)
+  - `worker = 8`: ~57.31 detik rata-rata (`34.3819s`, `32.9689s`, dan `104.5874s` pada ulangan ke-3)
+- **Kesimpulan:** Konfigurasi `worker = 4` konsisten mempercepat proses dibanding `serial` (~1.20x rata-rata), `worker = 2` lebih lambat karena *overhead* paralelisasi, dan `worker = 8` mencatat waktu tercepat pada dua ulangan awal (~33–34s) sebelum melonjak pada ulangan ke-3.
 
 # 5. Pernyataan AI
 # J01
